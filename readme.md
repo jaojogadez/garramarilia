@@ -1,6 +1,10 @@
 # 🚀 Garra Marília - DevMenthors
 
-![Status do Projeto](https://img.shields.io/badge/Status-Em%20Desenvolvimento-blue)
+![Status do Projeto](https://img.shields.io/badge/Status-Publicado-brightgreen)
+**[Acesse o site publicado](https://garramarilia.vercel.app/)**
+
+Site institucional para apoiar a divulgação, adoção de animais e doações à ONG GARRA de Marília.
+
 ## 📋 Índice
 * [Descrição](#-descrição)
 * [Tecnologias Utilizadas](#-tecnologias-utilizadas)
@@ -18,13 +22,14 @@ Este projeto tem o objetivo de colaborar com a instituição Garra Marília. Ele
 ## 💻 Tecnologias Utilizadas
 * HTML5
 * CSS3
+* JavaScript
 * Git (para controle de versão)
 * GitHub e Vercel (para hospedagem e colaboração)
 
 ## 📁 Estrutura de Pastas
 
 ```
-meu-projeto/
+garramarilia/
 ├── src/
 │   ├── assets/       # Mídias e recursos do projeto
 │   │   ├── icons/    # Ícones e pequenos gráficos
@@ -35,8 +40,13 @@ meu-projeto/
 │   ├── fonts/        # Arquivos de fontes
 │   ├── services/     # Módulos de serviço (ex: API)
 │   ├── libs/         # Bibliotecas externas
-│   └── index.html    # Arquivo principal
-└── README.md
+├── index.html        # Página inicial
+├── animais.html
+├── contact.html
+├── doacao.html
+├── robots.txt
+├── sitemap.xml
+└── readme.md
 ```
 
 ## 🛠️ Desenvolvimento e Instalação
@@ -44,13 +54,13 @@ Siga os passos abaixo para configurar o ambiente de desenvolvimento e executar o
 
 1.  **Clone o repositório:**
     ```bash
-    git clone [https://github.com/seu-usuario/seu-projeto.git](https://github.com/seu-usuario/seu-projeto.git)
+    git clone https://github.com/jaojogadez/garramarilia.git
     ```
 2.  **Navegue até a pasta do projeto:**
     ```bash
-    cd seu-projeto
+    cd garramarilia
     ```
-3.  **Abra o arquivo principal:** Abra o arquivo `src/index.html` em seu navegador para visualizar o projeto.
+3.  **Abra o arquivo principal:** Abra o arquivo `index.html` em seu navegador para visualizar o projeto.
 
 ## 🤝 Contribuição
 Sinta-se à vontade para abrir uma *issue* ou enviar um *pull request*! Para contribuir, siga estes passos:
