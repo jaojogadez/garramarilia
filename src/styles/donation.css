@@ -3,6 +3,10 @@
   Estilos para a seção de Doação.
 
 */
+#donation .donation-cards-container {
+  align-items: stretch;
+}
+
 #donation .container-row { 
   flex-direction: row;
 }

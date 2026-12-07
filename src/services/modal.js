@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     <ol>
                         <li>Copie o link acima</li>
                         <li>Cole no seu navegador</li>
-                        <li>Informe o valor mensal de R$ 100,00</li>
+                        <li>Informe R$ 100,00 para o apadrinhamento mensal ou escolha o valor da doação livre</li>
                         <li>Finalize o pagamento no PagSeguro</li>
                     </ol>
                 </div>
@@ -45,7 +45,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     <ol>
                         <li>Abra o app PicPay</li>
                         <li>Busque por <span>@onggarra</span></li>
-                        <li>Informe o valor mensal de R$ 100,00</li>
+                        <li>Informe R$ 100,00 para o apadrinhamento mensal ou escolha o valor da doação livre</li>
                         <li>Confirme o pagamento</li>
                     </ol>
                 </div>
@@ -65,14 +65,14 @@ document.addEventListener("DOMContentLoaded", () => {
                         <i class="fas fa-copy"></i> Copiar dados
                     </button>
                 </div>
-                <p class="text">Informe R$ 100,00 ao fazer a transferência mensal.</p>
+                <p class="text">Informe R$ 100,00 para o apadrinhamento mensal ou escolha o valor da doação livre.</p>
             `,
     },
     cartao: {
       title: `<h3 class="title"> <span class="material-symbols-outlined"> credit_card </span> Doar via Cartão de Crédito </h3>`,
       body: `
-                <p class="text">Para apadrinhar por R$ 100,00 mensais com cartão de crédito, peça orientações por e-mail.</p>
-                <a class="btn btn-secondary" href="mailto:garra.marilia@gmail.com?subject=Apadrinhamento%20com%20cart%C3%A3o">
+                <p class="text">Para apadrinhar ou fazer uma doação livre com cartão de crédito, peça orientações por e-mail.</p>
+                <a class="btn btn-secondary" href="mailto:garra.marilia@gmail.com?subject=Doa%C3%A7%C3%A3o%20com%20cart%C3%A3o">
                     Enviar e-mail
                 </a>
             `,

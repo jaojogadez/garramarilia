@@ -69,34 +69,42 @@
 }
 
 .container-donation {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 24px;
   background-color: var(--white-color);
-  padding: 35px;
+  padding: clamp(16px, 4vw, 35px);
   border-radius: 10px;
   max-width: 1000px;
   margin: auto;
-  gap: 0;
-  flex-wrap: nowrap;
 }
 
-.qrcode-section-container {
-  max-width: 450px;
-  width: 100%;
+.donation-options {
+  display: grid;
+  gap: 16px;
 }
 
-.container-donation-qrcode {
-  background-color: var(--white-color);
-  border: 1px solid var(--tertiary-color);
-  padding: 25px 10px;
-  border-radius: 8px;
-  display: inline-block;
-  box-shadow: 0 0 10px 4px rgba(255, 140, 0, 0.1);
+.donation-option,
+.donation-pix {
+  border: var(--border);
+  border-radius: 10px;
+  padding: 20px;
 }
 
-.container-donation-qrcode img {
-  width: 75%;
-  display: block;
-  margin: auto;
-  object-fit: cover;
+.donation-option:target {
+  border-color: var(--primary-color);
+}
+
+.donation-option .price {
+  margin: 8px 0;
+  font-size: 1.6em;
+}
+
+@media (max-width: 768px) {
+  .container-donation {
+    grid-template-columns: 1fr;
+  }
 }
 
 .donation-info-container {
@@ -112,8 +120,8 @@
 }
 
 .info-label-box {
-  background-color: var(--hover-color);
-  color: var(--btn-color);
+  background-color: var(--primary-color);
+  color: var(--white-color);
   font-weight: bold;
   padding: 4px 8px;
   border-radius: 4px;
