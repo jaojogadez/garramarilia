@@ -8,7 +8,7 @@
 }
 .donation-cards-container {
   gap: 30px;
-  justify-content: space-between;
+  justify-content: center;
   margin-bottom: 50px;
   width: 100%;
 }

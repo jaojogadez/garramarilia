@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     <ol>
                         <li>Copie o link acima</li>
                         <li>Cole no seu navegador</li>
-                        <li>Escolha o valor da doação</li>
+                        <li>Informe o valor mensal de R$ 100,00</li>
                         <li>Finalize o pagamento no PagSeguro</li>
                     </ol>
                 </div>
@@ -45,7 +45,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     <ol>
                         <li>Abra o app PicPay</li>
                         <li>Busque por <span>@onggarra</span></li>
-                        <li>Escolha o valor da doação</li>
+                        <li>Informe o valor mensal de R$ 100,00</li>
                         <li>Confirme o pagamento</li>
                     </ol>
                 </div>
@@ -65,24 +65,16 @@ document.addEventListener("DOMContentLoaded", () => {
                         <i class="fas fa-copy"></i> Copiar dados
                     </button>
                 </div>
-                <div class="toast">
-                    <p><span>Importante:</span> Após a transferência, envie o comprovante para nosso WhatsApp (14) 99827-7874 para receber seu certificado de doação.</p>
-                </div>
+                <p class="text">Informe R$ 100,00 ao fazer a transferência mensal.</p>
             `,
     },
     cartao: {
       title: `<h3 class="title"> <span class="material-symbols-outlined"> credit_card </span> Doar via Cartão de Crédito </h3>`,
       body: `
-                <p class="text">Para doar com cartão de crédito, entre em contato conosco via WhatsApp:</p>
-                <div class="info-box">
-                    <p style="font-size: 1.8rem;">(14) 99827-7874</p>
-                    <button class="btn btn-secondary" style="width: 100%;" onclick="window.open('https://wa.me/5514998277874', '_blank')">
-                        <i class="fab fa-whatsapp"></i> Abrir WhatsApp
-                    </button>
-                </div>
-                <div class="toast">
-                    Nossa equipe irá te orientar sobre as opções disponíveis para doação recorrente ou única com cartão de crédito.
-                </div>
+                <p class="text">Para apadrinhar por R$ 100,00 mensais com cartão de crédito, peça orientações por e-mail.</p>
+                <a class="btn btn-secondary" href="mailto:garra.marilia@gmail.com?subject=Apadrinhamento%20com%20cart%C3%A3o">
+                    Enviar e-mail
+                </a>
             `,
     },
   };
@@ -141,11 +133,9 @@ document.addEventListener("DOMContentLoaded", () => {
       "Banco do Brasil, Agência: 1234-5, Conta Corrente: 12345-6, CNPJ: 20.661.830/0001-77, Titular: ONG Instituto Garra";
     navigator.clipboard.writeText(data).then(() => {
       if (window.showToast) {
-        window.showToast("Dados bancários copiados! Envie o comprovante via WhatsApp: (14) 99827-7874", "success");
+        window.showToast("Dados bancários copiados!", "success");
       } else {
-        alert(
-          "Dados Bancários copiados! Não se esqueça de enviar o comprovante via WhatsApp: (14) 99827-7874."
-        );
+        alert("Dados bancários copiados!");
       }
     });
   };
