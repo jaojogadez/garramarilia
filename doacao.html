@@ -6,7 +6,7 @@
     <title>Ajude a ONG GARRA Marília | Doação Pix, Mensal</title>
     <meta
       name="description"
-      content="Sua doação garante ração, vacinas e tratamento veterinário para nossos cães e gatos resgatados em Marília/SP. Apadrinhe por R$ 100,00 por mês."
+      content="Sua doação garante ração, vacinas e tratamento veterinário para nossos cães e gatos resgatados em Marília/SP. Apadrinhe por R$ 100,00 por mês ou doe qualquer valor."
     />
     <meta
       name="keywords"
@@ -19,7 +19,7 @@
     />
     <meta
       property="og:description"
-      content="Sua doação garante ração, vacinas e tratamento veterinário para nossos cães e gatos resgatados em Marília/SP. Apadrinhe por R$ 100,00 por mês."
+      content="Sua doação garante ração, vacinas e tratamento veterinário para nossos cães e gatos resgatados em Marília/SP. Apadrinhe por R$ 100,00 por mês ou doe qualquer valor."
     />
     <meta property="og:type" content="website" />
     <meta
@@ -222,13 +222,24 @@
     <!-- Donation Start -->
     <section class="container" id="donation-page">
       <div class="container-row container-donation">
-        <div class="container-column qrcode-section-container">
-          <p class="text" style="text-align: center">
-            Use a chave Pix no aplicativo do seu banco e informe R$ 100,00.
+        <div class="donation-options">
+          <section class="donation-option" id="apadrinhamento-mensal">
+            <h2 class="subtitle">Apadrinhamento mensal</h2>
+            <p class="price">R$ 100,00/mês</p>
+            <p class="text">Ajude todos os meses com ração, vacinas, vermífugos e castrações.</p>
+          </section>
+          <section class="donation-option" id="doacao-livre">
+            <h2 class="subtitle">Doação livre</h2>
+            <p class="price">Qualquer valor</p>
+            <p class="text">Faça uma contribuição avulsa com o valor que você escolher.</p>
+          </section>
+        </div>
+        <div class="container-column donation-pix">
+          <h2 class="subtitle">Pagamento via Pix</h2>
+          <p class="text">
+            Copie a chave e abra o aplicativo do seu banco. Informe R$ 100,00
+            para o apadrinhamento mensal ou escolha o valor da doação livre.
           </p>
-          <div class="container-donation-qrcode">
-            <img src="src/assets/qrcode-big.png" alt="" />
-          </div>
           <div class="donation-info-container">
             <div class="info-block">
               <span class="info-label-box">Chave</span>
@@ -246,21 +257,8 @@
             </div>
           </div>
           <button type="button" class="btn btn-primary" id="copyPixBtn" onclick="copyPixCode(this)" style="width: 100%">
-            <span class="material-symbols-outlined"> qr_code </span>
             Copiar chave Pix
           </button>
-        </div>
-        <div
-          class="container-column"
-          style="justify-content: flex-start; padding: 0 25px"
-        >
-          <h2 class="title">Apadrinhamento Mensal</h2>
-          <p class="price">R$ 100,00/mês</p>
-          <p class="text">Sua contribuição mensal ajuda a custear:</p>
-          <ul class="benefits-list">
-            <li>Ração, vacinas e vermífugos</li>
-            <li>Castrações mensais</li>
-          </ul>
         </div>
       </div>
       <div class="container-fluid" style="margin-top: 2rem;">
@@ -305,7 +303,7 @@
           data-aos="fade-up"
           data-aos-delay="200"
         >
-          Veja como seu apadrinhamento ajuda a cuidar dos nossos animais.
+          Veja como sua contribuição ajuda a cuidar dos nossos animais.
         </p>
       </div>
       <div class="donation-cards-container">
