@@ -422,11 +422,11 @@ function criarCardAnimal(animal) {
                     ${animal.descricao}
                 </p>
                 <div class="container-row button-group">
-                    <a href="https://wa.me/5514998277874?text=${apadrinharMsg}" target="_blank" class="btn btn-secondary">
+                    <a href="mailto:garra.marilia@gmail.com?body=${apadrinharMsg}" class="btn btn-secondary">
                         <span class="material-symbols-outlined">favorite</span>
                         Apadrinhar
                     </a>
-                    <a href="https://wa.me/5514998277874?text=${adotarMsg}" target="_blank" class="btn btn-primary">Adotar</a>
+                    <a href="mailto:garra.marilia@gmail.com?body=${adotarMsg}" class="btn btn-primary">Adotar</a>
                 </div>
             </div>
         </div>

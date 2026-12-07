@@ -6,7 +6,7 @@
     <title>Ajude a ONG GARRA Marília | Doação Pix, Mensal</title>
     <meta
       name="description"
-      content="Sua doação garante ração, vacinas e tratamento veterinário para nossos cães e gatos resgatados em Marília/SP. Doe via PIX ou Apadrinhe mensalmente!"
+      content="Sua doação garante ração, vacinas e tratamento veterinário para nossos cães e gatos resgatados em Marília/SP. Apadrinhe por R$ 100,00 por mês."
     />
     <meta
       name="keywords"
@@ -19,7 +19,7 @@
     />
     <meta
       property="og:description"
-      content="Sua doação garante ração, vacinas e tratamento veterinário para nossos cães e gatos resgatados em Marília/SP. Doe via PIX ou Apadrinhe mensalmente!"
+      content="Sua doação garante ração, vacinas e tratamento veterinário para nossos cães e gatos resgatados em Marília/SP. Apadrinhe por R$ 100,00 por mês."
     />
     <meta property="og:type" content="website" />
     <meta
@@ -165,11 +165,10 @@
       </ul>
       <div class="sidebar-buttons">
         <a href="index.html#volunteer" class="btn btn-secondary btn-sm">Voluntariar</a>
-        <a href="#donation" class="btn btn-primary btn-sm">Doar</a>
+        <a href="#donation-page" class="btn btn-primary btn-sm">Doar</a>
       </div>
       <ul class="sidebar-list">
         <li>Pix: garra.marilia@gmail.com</li>
-        <li>WhatsApp: +55 (14) 99827-7874</li>
         <li>Rua Um, 547 - Padre Nóbrega</li>
         <li>Marília - São Paulo, CEP 17539-899</li>
       </ul>
@@ -225,10 +224,10 @@
       <div class="container-row container-donation">
         <div class="container-column qrcode-section-container">
           <p class="text" style="text-align: center">
-            Escaneie o QR Code com seu aplicativo do banco
+            Use a chave Pix no aplicativo do seu banco e informe R$ 100,00.
           </p>
           <div class="container-donation-qrcode">
-            <img src="src/assets/qrcode-big.png" id="qrcode-img" alt="qrcode" />
+            <img src="src/assets/qrcode-big.png" alt="" />
           </div>
           <div class="donation-info-container">
             <div class="info-block">
@@ -248,63 +247,20 @@
           </div>
           <button type="button" class="btn btn-primary" id="copyPixBtn" onclick="copyPixCode(this)" style="width: 100%">
             <span class="material-symbols-outlined"> qr_code </span>
-            Copiar Código Pix
+            Copiar chave Pix
           </button>
         </div>
         <div
           class="container-column"
           style="justify-content: flex-start; padding: 0 25px"
         >
-          <h3 class="title">Doe Rapidamente via PIX</h3>
-          <p class="text">Forma mais rápida e sem taxas de intermediação</p>
-          <div class="container-row buttons-donation">
-            <button
-              type="button"
-              class="btn btn-secondary see-all-btn"
-              style="margin: 0"
-              data-type="unica"
-            >
-              Doação Única
-            </button>
-            <button
-              type="button"
-              class="btn btn-secondary see-all-btn active"
-              style="margin: 0"
-              data-type="mensal"
-            >
-              Apadrinhamento Mensal
-            </button>
-            <button
-              type="button"
-              class="btn btn-secondary see-all-btn"
-              style="margin: 0"
-              data-type="tratamento"
-            >
-              Doação p/ Tratamento
-            </button>
-            <button
-              type="button"
-              class="btn btn-secondary see-all-btn"
-              style="margin: 0"
-              data-type="outro"
-            >
-              Outro Valor
-            </button>
-          </div>
-          <p class="text" id="subtitle">Ajude todos os meses com:</p>
-          <ul class="benefits-list" id="benefits-list">
-            <li>Garante 1 dia de alimentação</li>
-            <li>Ajuda em resgates imediatos</li>
-            <li>Receba um comprovante transparente</li>
+          <h2 class="title">Apadrinhamento Mensal</h2>
+          <p class="price">R$ 100,00/mês</p>
+          <p class="text">Sua contribuição mensal ajuda a custear:</p>
+          <ul class="benefits-list">
+            <li>Ração, vacinas e vermífugos</li>
+            <li>Castrações mensais</li>
           </ul>
-          <p class="price" id="donation-price">R$35,00/mês</p>
-          <div class="toast" style="margin-top: auto">
-            <p class="text">
-              <span>Importante:</span> Após doar, envie o comprovante para nosso
-              WhatsApp <span>(14) 99827-7874</span> para recebermos e enviarmos
-              seu certificado!
-            </p>
-          </div>
         </div>
       </div>
       <div class="container-fluid" style="margin-top: 2rem;">
@@ -349,8 +305,7 @@
           data-aos="fade-up"
           data-aos-delay="200"
         >
-          Qualquer valor faz diferença na vida dos nossos animais. Veja como sua
-          doação é transformada em cuidado real.
+          Veja como seu apadrinhamento ajuda a cuidar dos nossos animais.
         </p>
       </div>
       <div class="donation-cards-container">
@@ -559,16 +514,15 @@
           <h3 class="subtitle footer-section-title">Contato</h3>
           <ul class="footer-list">
             <li>garra.marilia@gmail.com</li>
-            <li>WhatsApp: +55 (14) 99827-7874</li>
             <li>Rua Um, 547 - Padre Nóbrega</li>
             <li>Marília - São Paulo, CEP 17539-899</li>
           </ul>
         </div>
-        <a href="#donation" class="container-column footer-pix-col">
+        <a href="#donation-page" class="container-column footer-pix-col">
           <h3 class="subtitle footer-section-title">Doe via Pix</h3>
           <img
             src="src/assets/qrcode.png"
-            alt="QR Code Pix"
+            alt=""
             class="footer-qrcode"
             loading="lazy"
           />
@@ -586,46 +540,8 @@
       </div>
     </footer>
     <!-- Footer End -->
-    <!-- Floating WhatsApp Button -->
-    <a
-      href="https://wa.me/5514998277874?text=Ol%C3%A1%21+Gostaria+de+saber+mais+sobre+como+fazer+uma+doa%C3%A7%C3%A3o+para+a+ONG+GARRA."
-      class="whatsapp-floating-btn"
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label="Falar conosco no WhatsApp"
-    >
-      <img
-        src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
-        alt="WhatsApp"
-      />
-    </a>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script type="module" src="src/scripts/index.js"></script>
-    <script src="src/services/donation.js"></script>
     <script src="src/services/modal.js"></script>
-    <script>
-      // 1. pegar o plano da URL
-      const params = new URLSearchParams(window.location.search);
-      const plano = params.get('plano');
-
-      // 2. função para ativar o card correspondente
-      function ativarCard(plano) {
-        const cards = document.querySelectorAll('.donation-card-option');
-
-        cards.forEach(card => {
-          card.classList.remove('active-card');
-          if (card.dataset.plano === plano) {
-            card.classList.add('active-card');
-            card.scrollIntoView({ behavior: "smooth", block: "center" });
-          }
-        });
-      }
-
-      // 3. ativar automaticamente caso o plano exista
-      if (plano) {
-        ativarCard(plano);
-      }
-    </script>
-
   </body>
 </html>

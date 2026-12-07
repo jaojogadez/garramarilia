@@ -66,17 +66,11 @@ document.addEventListener('DOMContentLoaded', () => {
       const whatsapp = volunteerForm.querySelector('#whatsapp')?.value?.trim() || '';
       const area = volunteerForm.querySelector('#area')?.value?.trim() || '';
 
-      const msg =
-        `*Nova Inscrição de Voluntário - ONG GARRA*\n\n` +
-        `*Nome:* ${nome}\n` +
-        `*E-mail:* ${email}\n` +
-        `*WhatsApp:* ${whatsapp}\n` +
-        `*Área de Interesse:* ${area || 'Geral'}`;
-
-      const whatsappUrl = `https://wa.me/5514998277874?text=${encodeURIComponent(msg)}`;
-      window.open(whatsappUrl, '_blank');
-      volunteerForm.reset();
-      window.showToast('Inscrição enviada! Redirecionando para o WhatsApp oficial.', 'success');
+      const subject = encodeURIComponent('Inscrição de voluntariado - ONG GARRA');
+      const body = encodeURIComponent(
+        `Nome: ${nome}\r\nE-mail: ${email}\r\nWhatsApp: ${whatsapp}\r\nÁrea de interesse: ${area || 'Geral'}`
+      );
+      window.location.href = `mailto:garra.marilia@gmail.com?subject=${subject}&body=${body}`;
     });
   }
 
